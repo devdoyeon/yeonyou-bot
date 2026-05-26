@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Secrets & local config
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
